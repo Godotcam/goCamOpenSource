@@ -537,7 +537,11 @@ var AvsFactory;
                 ScanIdAgeVerificationIntro.instance.ui.ScanIdAgeVerificationTypeArea.show();
                 if (stateCode !== null) {
                     if (Avs.Config.scanIdList[countryCode]['stateList'][stateCode]['idConfig']['idCard'].length > 0) {
-                        ScanIdAgeVerificationIntro.instance.ui.ScanIdAgeVerificationTypeSelect.addOption('Identity card', 'idCard', false);
+                        var identityCardLabel = 'Identity card';
+                        if (countryCode == 'BR') {
+                            identityCardLabel += ' (New version only)';
+                        }
+                        ScanIdAgeVerificationIntro.instance.ui.ScanIdAgeVerificationTypeSelect.addOption(identityCardLabel, 'idCard', false);
                     }
                     if (Avs.Config.scanIdList[countryCode]['stateList'][stateCode]['idConfig']['passport'].length > 0) {
                         ScanIdAgeVerificationIntro.instance.ui.ScanIdAgeVerificationTypeSelect.addOption('Passport', 'passport', false);

@@ -137,7 +137,13 @@ namespace AvsFactory {
 
 				if (stateCode !== null) {
 					if (Avs.Config.scanIdList[countryCode]['stateList'][stateCode]['idConfig']['idCard'].length > 0) {
-						instance.ui.ScanIdAgeVerificationTypeSelect.addOption('Identity card', 'idCard', false);
+						
+						let identityCardLabel = 'Identity card';
+						if (countryCode == 'BR') {
+							identityCardLabel += ' (New version only)';
+						}
+
+						instance.ui.ScanIdAgeVerificationTypeSelect.addOption(identityCardLabel, 'idCard', false);
 					}
 
 					if (Avs.Config.scanIdList[countryCode]['stateList'][stateCode]['idConfig']['passport'].length > 0) {

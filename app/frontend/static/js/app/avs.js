@@ -1966,6 +1966,7761 @@ var Avs;
                     ]
                 }
             },
+            "BR": {
+                "countryName": "Brazil",
+                "hasMultipleState": true,
+                "stateList": {
+                    "AC": {
+                        "stateName": "Acre",
+                        "idConfig": {
+                            "idCard": [
+                                {
+                                    "year": 2023,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 526,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 266,
+                                            "height": 72,
+                                            "top": 294,
+                                            "left": 259
+                                        },
+                                        "faceArea": {
+                                            "width": 143,
+                                            "height": 171,
+                                            "top": 278,
+                                            "left": 106,
+                                            "birthDateAreaDistance": {
+                                                "top": 16,
+                                                "left": 153
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2025,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 511,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 267,
+                                            "height": 79,
+                                            "top": 329,
+                                            "left": 153
+                                        },
+                                        "faceArea": {
+                                            "width": 138,
+                                            "height": 121,
+                                            "top": 249,
+                                            "left": 43,
+                                            "birthDateAreaDistance": {
+                                                "top": 80,
+                                                "left": 110
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ],
+                            "passport": [
+                                {
+                                    "year": 2015,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 BRA",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/BRA([0-9]{2})([0-9]{2})([0-9]{2})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 3,
+                                            "month": 2,
+                                            "year": 1
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 557,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 339,
+                                            "height": 79,
+                                            "top": 455,
+                                            "left": 155
+                                        },
+                                        "faceArea": {
+                                            "width": 161,
+                                            "height": 148,
+                                            "top": 175,
+                                            "left": 51,
+                                            "birthDateAreaDistance": {
+                                                "top": 280,
+                                                "left": 104
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2023,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 BRA",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/BRA([0-9]{2})([0-9]{2})([0-9]{2})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 3,
+                                            "month": 2,
+                                            "year": 1
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 550,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 357,
+                                            "height": 92,
+                                            "top": 445,
+                                            "left": 110
+                                        },
+                                        "faceArea": {
+                                            "width": 168,
+                                            "height": 158,
+                                            "top": 176,
+                                            "left": 50,
+                                            "birthDateAreaDistance": {
+                                                "top": 269,
+                                                "left": 60
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ],
+                            "driverLicence": [
+                                {
+                                    "year": 2017,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 536,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 269,
+                                            "height": 105,
+                                            "top": 201,
+                                            "left": 524
+                                        },
+                                        "faceArea": {
+                                            "width": 167,
+                                            "height": 164,
+                                            "top": 223,
+                                            "left": 163,
+                                            "birthDateAreaDistance": {
+                                                "top": -22,
+                                                "left": 361
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2022,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 545,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 245,
+                                            "height": 85,
+                                            "top": 108,
+                                            "left": 550
+                                        },
+                                        "faceArea": {
+                                            "width": 177,
+                                            "height": 180,
+                                            "top": 254,
+                                            "left": 138,
+                                            "birthDateAreaDistance": {
+                                                "top": -146,
+                                                "left": 412
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ]
+                        }
+                    },
+                    "AL": {
+                        "stateName": "Alagoas",
+                        "idConfig": {
+                            "idCard": [
+                                {
+                                    "year": 2023,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 526,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 266,
+                                            "height": 72,
+                                            "top": 294,
+                                            "left": 259
+                                        },
+                                        "faceArea": {
+                                            "width": 143,
+                                            "height": 171,
+                                            "top": 278,
+                                            "left": 106,
+                                            "birthDateAreaDistance": {
+                                                "top": 16,
+                                                "left": 153
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2025,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 511,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 267,
+                                            "height": 79,
+                                            "top": 329,
+                                            "left": 153
+                                        },
+                                        "faceArea": {
+                                            "width": 138,
+                                            "height": 121,
+                                            "top": 249,
+                                            "left": 43,
+                                            "birthDateAreaDistance": {
+                                                "top": 80,
+                                                "left": 110
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ],
+                            "passport": [
+                                {
+                                    "year": 2015,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 BRA",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/BRA([0-9]{2})([0-9]{2})([0-9]{2})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 3,
+                                            "month": 2,
+                                            "year": 1
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 557,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 339,
+                                            "height": 79,
+                                            "top": 455,
+                                            "left": 155
+                                        },
+                                        "faceArea": {
+                                            "width": 161,
+                                            "height": 148,
+                                            "top": 175,
+                                            "left": 51,
+                                            "birthDateAreaDistance": {
+                                                "top": 280,
+                                                "left": 104
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2023,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 BRA",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/BRA([0-9]{2})([0-9]{2})([0-9]{2})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 3,
+                                            "month": 2,
+                                            "year": 1
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 550,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 357,
+                                            "height": 92,
+                                            "top": 445,
+                                            "left": 110
+                                        },
+                                        "faceArea": {
+                                            "width": 168,
+                                            "height": 158,
+                                            "top": 176,
+                                            "left": 50,
+                                            "birthDateAreaDistance": {
+                                                "top": 269,
+                                                "left": 60
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ],
+                            "driverLicence": [
+                                {
+                                    "year": 2017,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 536,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 269,
+                                            "height": 105,
+                                            "top": 201,
+                                            "left": 524
+                                        },
+                                        "faceArea": {
+                                            "width": 167,
+                                            "height": 164,
+                                            "top": 223,
+                                            "left": 163,
+                                            "birthDateAreaDistance": {
+                                                "top": -22,
+                                                "left": 361
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2022,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 545,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 245,
+                                            "height": 85,
+                                            "top": 108,
+                                            "left": 550
+                                        },
+                                        "faceArea": {
+                                            "width": 177,
+                                            "height": 180,
+                                            "top": 254,
+                                            "left": 138,
+                                            "birthDateAreaDistance": {
+                                                "top": -146,
+                                                "left": 412
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ]
+                        }
+                    },
+                    "AM": {
+                        "stateName": "Amazonas",
+                        "idConfig": {
+                            "idCard": [
+                                {
+                                    "year": 2023,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 526,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 266,
+                                            "height": 72,
+                                            "top": 294,
+                                            "left": 259
+                                        },
+                                        "faceArea": {
+                                            "width": 143,
+                                            "height": 171,
+                                            "top": 278,
+                                            "left": 106,
+                                            "birthDateAreaDistance": {
+                                                "top": 16,
+                                                "left": 153
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2025,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 511,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 267,
+                                            "height": 79,
+                                            "top": 329,
+                                            "left": 153
+                                        },
+                                        "faceArea": {
+                                            "width": 138,
+                                            "height": 121,
+                                            "top": 249,
+                                            "left": 43,
+                                            "birthDateAreaDistance": {
+                                                "top": 80,
+                                                "left": 110
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ],
+                            "passport": [
+                                {
+                                    "year": 2015,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 BRA",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/BRA([0-9]{2})([0-9]{2})([0-9]{2})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 3,
+                                            "month": 2,
+                                            "year": 1
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 557,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 339,
+                                            "height": 79,
+                                            "top": 455,
+                                            "left": 155
+                                        },
+                                        "faceArea": {
+                                            "width": 161,
+                                            "height": 148,
+                                            "top": 175,
+                                            "left": 51,
+                                            "birthDateAreaDistance": {
+                                                "top": 280,
+                                                "left": 104
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2023,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 BRA",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/BRA([0-9]{2})([0-9]{2})([0-9]{2})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 3,
+                                            "month": 2,
+                                            "year": 1
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 550,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 357,
+                                            "height": 92,
+                                            "top": 445,
+                                            "left": 110
+                                        },
+                                        "faceArea": {
+                                            "width": 168,
+                                            "height": 158,
+                                            "top": 176,
+                                            "left": 50,
+                                            "birthDateAreaDistance": {
+                                                "top": 269,
+                                                "left": 60
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ],
+                            "driverLicence": [
+                                {
+                                    "year": 2017,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 536,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 269,
+                                            "height": 105,
+                                            "top": 201,
+                                            "left": 524
+                                        },
+                                        "faceArea": {
+                                            "width": 167,
+                                            "height": 164,
+                                            "top": 223,
+                                            "left": 163,
+                                            "birthDateAreaDistance": {
+                                                "top": -22,
+                                                "left": 361
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2022,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 545,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 245,
+                                            "height": 85,
+                                            "top": 108,
+                                            "left": 550
+                                        },
+                                        "faceArea": {
+                                            "width": 177,
+                                            "height": 180,
+                                            "top": 254,
+                                            "left": 138,
+                                            "birthDateAreaDistance": {
+                                                "top": -146,
+                                                "left": 412
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ]
+                        }
+                    },
+                    "AP": {
+                        "stateName": "Amapá",
+                        "idConfig": {
+                            "idCard": [
+                                {
+                                    "year": 2023,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 526,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 266,
+                                            "height": 72,
+                                            "top": 294,
+                                            "left": 259
+                                        },
+                                        "faceArea": {
+                                            "width": 143,
+                                            "height": 171,
+                                            "top": 278,
+                                            "left": 106,
+                                            "birthDateAreaDistance": {
+                                                "top": 16,
+                                                "left": 153
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2025,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 511,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 267,
+                                            "height": 79,
+                                            "top": 329,
+                                            "left": 153
+                                        },
+                                        "faceArea": {
+                                            "width": 138,
+                                            "height": 121,
+                                            "top": 249,
+                                            "left": 43,
+                                            "birthDateAreaDistance": {
+                                                "top": 80,
+                                                "left": 110
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ],
+                            "passport": [
+                                {
+                                    "year": 2015,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 BRA",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/BRA([0-9]{2})([0-9]{2})([0-9]{2})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 3,
+                                            "month": 2,
+                                            "year": 1
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 557,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 339,
+                                            "height": 79,
+                                            "top": 455,
+                                            "left": 155
+                                        },
+                                        "faceArea": {
+                                            "width": 161,
+                                            "height": 148,
+                                            "top": 175,
+                                            "left": 51,
+                                            "birthDateAreaDistance": {
+                                                "top": 280,
+                                                "left": 104
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2023,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 BRA",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/BRA([0-9]{2})([0-9]{2})([0-9]{2})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 3,
+                                            "month": 2,
+                                            "year": 1
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 550,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 357,
+                                            "height": 92,
+                                            "top": 445,
+                                            "left": 110
+                                        },
+                                        "faceArea": {
+                                            "width": 168,
+                                            "height": 158,
+                                            "top": 176,
+                                            "left": 50,
+                                            "birthDateAreaDistance": {
+                                                "top": 269,
+                                                "left": 60
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ],
+                            "driverLicence": [
+                                {
+                                    "year": 2017,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 536,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 269,
+                                            "height": 105,
+                                            "top": 201,
+                                            "left": 524
+                                        },
+                                        "faceArea": {
+                                            "width": 167,
+                                            "height": 164,
+                                            "top": 223,
+                                            "left": 163,
+                                            "birthDateAreaDistance": {
+                                                "top": -22,
+                                                "left": 361
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2022,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 545,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 245,
+                                            "height": 85,
+                                            "top": 108,
+                                            "left": 550
+                                        },
+                                        "faceArea": {
+                                            "width": 177,
+                                            "height": 180,
+                                            "top": 254,
+                                            "left": 138,
+                                            "birthDateAreaDistance": {
+                                                "top": -146,
+                                                "left": 412
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ]
+                        }
+                    },
+                    "BA": {
+                        "stateName": "Bahia",
+                        "idConfig": {
+                            "idCard": [
+                                {
+                                    "year": 2023,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 526,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 266,
+                                            "height": 72,
+                                            "top": 294,
+                                            "left": 259
+                                        },
+                                        "faceArea": {
+                                            "width": 143,
+                                            "height": 171,
+                                            "top": 278,
+                                            "left": 106,
+                                            "birthDateAreaDistance": {
+                                                "top": 16,
+                                                "left": 153
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2025,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 511,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 267,
+                                            "height": 79,
+                                            "top": 329,
+                                            "left": 153
+                                        },
+                                        "faceArea": {
+                                            "width": 138,
+                                            "height": 121,
+                                            "top": 249,
+                                            "left": 43,
+                                            "birthDateAreaDistance": {
+                                                "top": 80,
+                                                "left": 110
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ],
+                            "passport": [
+                                {
+                                    "year": 2015,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 BRA",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/BRA([0-9]{2})([0-9]{2})([0-9]{2})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 3,
+                                            "month": 2,
+                                            "year": 1
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 557,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 339,
+                                            "height": 79,
+                                            "top": 455,
+                                            "left": 155
+                                        },
+                                        "faceArea": {
+                                            "width": 161,
+                                            "height": 148,
+                                            "top": 175,
+                                            "left": 51,
+                                            "birthDateAreaDistance": {
+                                                "top": 280,
+                                                "left": 104
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2023,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 BRA",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/BRA([0-9]{2})([0-9]{2})([0-9]{2})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 3,
+                                            "month": 2,
+                                            "year": 1
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 550,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 357,
+                                            "height": 92,
+                                            "top": 445,
+                                            "left": 110
+                                        },
+                                        "faceArea": {
+                                            "width": 168,
+                                            "height": 158,
+                                            "top": 176,
+                                            "left": 50,
+                                            "birthDateAreaDistance": {
+                                                "top": 269,
+                                                "left": 60
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ],
+                            "driverLicence": [
+                                {
+                                    "year": 2017,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 536,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 269,
+                                            "height": 105,
+                                            "top": 201,
+                                            "left": 524
+                                        },
+                                        "faceArea": {
+                                            "width": 167,
+                                            "height": 164,
+                                            "top": 223,
+                                            "left": 163,
+                                            "birthDateAreaDistance": {
+                                                "top": -22,
+                                                "left": 361
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2022,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 545,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 245,
+                                            "height": 85,
+                                            "top": 108,
+                                            "left": 550
+                                        },
+                                        "faceArea": {
+                                            "width": 177,
+                                            "height": 180,
+                                            "top": 254,
+                                            "left": 138,
+                                            "birthDateAreaDistance": {
+                                                "top": -146,
+                                                "left": 412
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ]
+                        }
+                    },
+                    "CE": {
+                        "stateName": "Ceará",
+                        "idConfig": {
+                            "idCard": [
+                                {
+                                    "year": 2023,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 526,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 266,
+                                            "height": 72,
+                                            "top": 294,
+                                            "left": 259
+                                        },
+                                        "faceArea": {
+                                            "width": 143,
+                                            "height": 171,
+                                            "top": 278,
+                                            "left": 106,
+                                            "birthDateAreaDistance": {
+                                                "top": 16,
+                                                "left": 153
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2025,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 511,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 267,
+                                            "height": 79,
+                                            "top": 329,
+                                            "left": 153
+                                        },
+                                        "faceArea": {
+                                            "width": 138,
+                                            "height": 121,
+                                            "top": 249,
+                                            "left": 43,
+                                            "birthDateAreaDistance": {
+                                                "top": 80,
+                                                "left": 110
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ],
+                            "passport": [
+                                {
+                                    "year": 2015,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 BRA",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/BRA([0-9]{2})([0-9]{2})([0-9]{2})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 3,
+                                            "month": 2,
+                                            "year": 1
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 557,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 339,
+                                            "height": 79,
+                                            "top": 455,
+                                            "left": 155
+                                        },
+                                        "faceArea": {
+                                            "width": 161,
+                                            "height": 148,
+                                            "top": 175,
+                                            "left": 51,
+                                            "birthDateAreaDistance": {
+                                                "top": 280,
+                                                "left": 104
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2023,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 BRA",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/BRA([0-9]{2})([0-9]{2})([0-9]{2})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 3,
+                                            "month": 2,
+                                            "year": 1
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 550,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 357,
+                                            "height": 92,
+                                            "top": 445,
+                                            "left": 110
+                                        },
+                                        "faceArea": {
+                                            "width": 168,
+                                            "height": 158,
+                                            "top": 176,
+                                            "left": 50,
+                                            "birthDateAreaDistance": {
+                                                "top": 269,
+                                                "left": 60
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ],
+                            "driverLicence": [
+                                {
+                                    "year": 2017,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 536,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 269,
+                                            "height": 105,
+                                            "top": 201,
+                                            "left": 524
+                                        },
+                                        "faceArea": {
+                                            "width": 167,
+                                            "height": 164,
+                                            "top": 223,
+                                            "left": 163,
+                                            "birthDateAreaDistance": {
+                                                "top": -22,
+                                                "left": 361
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2022,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 545,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 245,
+                                            "height": 85,
+                                            "top": 108,
+                                            "left": 550
+                                        },
+                                        "faceArea": {
+                                            "width": 177,
+                                            "height": 180,
+                                            "top": 254,
+                                            "left": 138,
+                                            "birthDateAreaDistance": {
+                                                "top": -146,
+                                                "left": 412
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ]
+                        }
+                    },
+                    "DF": {
+                        "stateName": "Distrito Federal",
+                        "idConfig": {
+                            "idCard": [
+                                {
+                                    "year": 2023,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 526,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 266,
+                                            "height": 72,
+                                            "top": 294,
+                                            "left": 259
+                                        },
+                                        "faceArea": {
+                                            "width": 143,
+                                            "height": 171,
+                                            "top": 278,
+                                            "left": 106,
+                                            "birthDateAreaDistance": {
+                                                "top": 16,
+                                                "left": 153
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2025,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 511,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 267,
+                                            "height": 79,
+                                            "top": 329,
+                                            "left": 153
+                                        },
+                                        "faceArea": {
+                                            "width": 138,
+                                            "height": 121,
+                                            "top": 249,
+                                            "left": 43,
+                                            "birthDateAreaDistance": {
+                                                "top": 80,
+                                                "left": 110
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ],
+                            "passport": [
+                                {
+                                    "year": 2015,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 BRA",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/BRA([0-9]{2})([0-9]{2})([0-9]{2})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 3,
+                                            "month": 2,
+                                            "year": 1
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 557,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 339,
+                                            "height": 79,
+                                            "top": 455,
+                                            "left": 155
+                                        },
+                                        "faceArea": {
+                                            "width": 161,
+                                            "height": 148,
+                                            "top": 175,
+                                            "left": 51,
+                                            "birthDateAreaDistance": {
+                                                "top": 280,
+                                                "left": 104
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2023,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 BRA",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/BRA([0-9]{2})([0-9]{2})([0-9]{2})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 3,
+                                            "month": 2,
+                                            "year": 1
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 550,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 357,
+                                            "height": 92,
+                                            "top": 445,
+                                            "left": 110
+                                        },
+                                        "faceArea": {
+                                            "width": 168,
+                                            "height": 158,
+                                            "top": 176,
+                                            "left": 50,
+                                            "birthDateAreaDistance": {
+                                                "top": 269,
+                                                "left": 60
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ],
+                            "driverLicence": [
+                                {
+                                    "year": 2017,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 536,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 269,
+                                            "height": 105,
+                                            "top": 201,
+                                            "left": 524
+                                        },
+                                        "faceArea": {
+                                            "width": 167,
+                                            "height": 164,
+                                            "top": 223,
+                                            "left": 163,
+                                            "birthDateAreaDistance": {
+                                                "top": -22,
+                                                "left": 361
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2022,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 545,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 245,
+                                            "height": 85,
+                                            "top": 108,
+                                            "left": 550
+                                        },
+                                        "faceArea": {
+                                            "width": 177,
+                                            "height": 180,
+                                            "top": 254,
+                                            "left": 138,
+                                            "birthDateAreaDistance": {
+                                                "top": -146,
+                                                "left": 412
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ]
+                        }
+                    },
+                    "ES": {
+                        "stateName": "Espírito Santo",
+                        "idConfig": {
+                            "idCard": [
+                                {
+                                    "year": 2023,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 526,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 266,
+                                            "height": 72,
+                                            "top": 294,
+                                            "left": 259
+                                        },
+                                        "faceArea": {
+                                            "width": 143,
+                                            "height": 171,
+                                            "top": 278,
+                                            "left": 106,
+                                            "birthDateAreaDistance": {
+                                                "top": 16,
+                                                "left": 153
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2025,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 511,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 267,
+                                            "height": 79,
+                                            "top": 329,
+                                            "left": 153
+                                        },
+                                        "faceArea": {
+                                            "width": 138,
+                                            "height": 121,
+                                            "top": 249,
+                                            "left": 43,
+                                            "birthDateAreaDistance": {
+                                                "top": 80,
+                                                "left": 110
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ],
+                            "passport": [
+                                {
+                                    "year": 2015,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 BRA",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/BRA([0-9]{2})([0-9]{2})([0-9]{2})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 3,
+                                            "month": 2,
+                                            "year": 1
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 557,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 339,
+                                            "height": 79,
+                                            "top": 455,
+                                            "left": 155
+                                        },
+                                        "faceArea": {
+                                            "width": 161,
+                                            "height": 148,
+                                            "top": 175,
+                                            "left": 51,
+                                            "birthDateAreaDistance": {
+                                                "top": 280,
+                                                "left": 104
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2023,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 BRA",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/BRA([0-9]{2})([0-9]{2})([0-9]{2})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 3,
+                                            "month": 2,
+                                            "year": 1
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 550,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 357,
+                                            "height": 92,
+                                            "top": 445,
+                                            "left": 110
+                                        },
+                                        "faceArea": {
+                                            "width": 168,
+                                            "height": 158,
+                                            "top": 176,
+                                            "left": 50,
+                                            "birthDateAreaDistance": {
+                                                "top": 269,
+                                                "left": 60
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ],
+                            "driverLicence": [
+                                {
+                                    "year": 2017,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 536,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 269,
+                                            "height": 105,
+                                            "top": 201,
+                                            "left": 524
+                                        },
+                                        "faceArea": {
+                                            "width": 167,
+                                            "height": 164,
+                                            "top": 223,
+                                            "left": 163,
+                                            "birthDateAreaDistance": {
+                                                "top": -22,
+                                                "left": 361
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2022,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 545,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 245,
+                                            "height": 85,
+                                            "top": 108,
+                                            "left": 550
+                                        },
+                                        "faceArea": {
+                                            "width": 177,
+                                            "height": 180,
+                                            "top": 254,
+                                            "left": 138,
+                                            "birthDateAreaDistance": {
+                                                "top": -146,
+                                                "left": 412
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ]
+                        }
+                    },
+                    "GO": {
+                        "stateName": "Goiás",
+                        "idConfig": {
+                            "idCard": [
+                                {
+                                    "year": 2023,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 526,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 266,
+                                            "height": 72,
+                                            "top": 294,
+                                            "left": 259
+                                        },
+                                        "faceArea": {
+                                            "width": 143,
+                                            "height": 171,
+                                            "top": 278,
+                                            "left": 106,
+                                            "birthDateAreaDistance": {
+                                                "top": 16,
+                                                "left": 153
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2025,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 511,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 267,
+                                            "height": 79,
+                                            "top": 329,
+                                            "left": 153
+                                        },
+                                        "faceArea": {
+                                            "width": 138,
+                                            "height": 121,
+                                            "top": 249,
+                                            "left": 43,
+                                            "birthDateAreaDistance": {
+                                                "top": 80,
+                                                "left": 110
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ],
+                            "passport": [
+                                {
+                                    "year": 2015,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 BRA",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/BRA([0-9]{2})([0-9]{2})([0-9]{2})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 3,
+                                            "month": 2,
+                                            "year": 1
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 557,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 339,
+                                            "height": 79,
+                                            "top": 455,
+                                            "left": 155
+                                        },
+                                        "faceArea": {
+                                            "width": 161,
+                                            "height": 148,
+                                            "top": 175,
+                                            "left": 51,
+                                            "birthDateAreaDistance": {
+                                                "top": 280,
+                                                "left": 104
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2023,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 BRA",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/BRA([0-9]{2})([0-9]{2})([0-9]{2})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 3,
+                                            "month": 2,
+                                            "year": 1
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 550,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 357,
+                                            "height": 92,
+                                            "top": 445,
+                                            "left": 110
+                                        },
+                                        "faceArea": {
+                                            "width": 168,
+                                            "height": 158,
+                                            "top": 176,
+                                            "left": 50,
+                                            "birthDateAreaDistance": {
+                                                "top": 269,
+                                                "left": 60
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ],
+                            "driverLicence": [
+                                {
+                                    "year": 2017,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 536,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 269,
+                                            "height": 105,
+                                            "top": 201,
+                                            "left": 524
+                                        },
+                                        "faceArea": {
+                                            "width": 167,
+                                            "height": 164,
+                                            "top": 223,
+                                            "left": 163,
+                                            "birthDateAreaDistance": {
+                                                "top": -22,
+                                                "left": 361
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2022,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 545,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 245,
+                                            "height": 85,
+                                            "top": 108,
+                                            "left": 550
+                                        },
+                                        "faceArea": {
+                                            "width": 177,
+                                            "height": 180,
+                                            "top": 254,
+                                            "left": 138,
+                                            "birthDateAreaDistance": {
+                                                "top": -146,
+                                                "left": 412
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ]
+                        }
+                    },
+                    "MA": {
+                        "stateName": "Maranhão",
+                        "idConfig": {
+                            "idCard": [
+                                {
+                                    "year": 2023,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 526,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 266,
+                                            "height": 72,
+                                            "top": 294,
+                                            "left": 259
+                                        },
+                                        "faceArea": {
+                                            "width": 143,
+                                            "height": 171,
+                                            "top": 278,
+                                            "left": 106,
+                                            "birthDateAreaDistance": {
+                                                "top": 16,
+                                                "left": 153
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2025,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 511,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 267,
+                                            "height": 79,
+                                            "top": 329,
+                                            "left": 153
+                                        },
+                                        "faceArea": {
+                                            "width": 138,
+                                            "height": 121,
+                                            "top": 249,
+                                            "left": 43,
+                                            "birthDateAreaDistance": {
+                                                "top": 80,
+                                                "left": 110
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ],
+                            "passport": [
+                                {
+                                    "year": 2015,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 BRA",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/BRA([0-9]{2})([0-9]{2})([0-9]{2})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 3,
+                                            "month": 2,
+                                            "year": 1
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 557,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 339,
+                                            "height": 79,
+                                            "top": 455,
+                                            "left": 155
+                                        },
+                                        "faceArea": {
+                                            "width": 161,
+                                            "height": 148,
+                                            "top": 175,
+                                            "left": 51,
+                                            "birthDateAreaDistance": {
+                                                "top": 280,
+                                                "left": 104
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2023,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 BRA",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/BRA([0-9]{2})([0-9]{2})([0-9]{2})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 3,
+                                            "month": 2,
+                                            "year": 1
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 550,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 357,
+                                            "height": 92,
+                                            "top": 445,
+                                            "left": 110
+                                        },
+                                        "faceArea": {
+                                            "width": 168,
+                                            "height": 158,
+                                            "top": 176,
+                                            "left": 50,
+                                            "birthDateAreaDistance": {
+                                                "top": 269,
+                                                "left": 60
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ],
+                            "driverLicence": [
+                                {
+                                    "year": 2017,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 536,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 269,
+                                            "height": 105,
+                                            "top": 201,
+                                            "left": 524
+                                        },
+                                        "faceArea": {
+                                            "width": 167,
+                                            "height": 164,
+                                            "top": 223,
+                                            "left": 163,
+                                            "birthDateAreaDistance": {
+                                                "top": -22,
+                                                "left": 361
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2022,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 545,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 245,
+                                            "height": 85,
+                                            "top": 108,
+                                            "left": 550
+                                        },
+                                        "faceArea": {
+                                            "width": 177,
+                                            "height": 180,
+                                            "top": 254,
+                                            "left": 138,
+                                            "birthDateAreaDistance": {
+                                                "top": -146,
+                                                "left": 412
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ]
+                        }
+                    },
+                    "MG": {
+                        "stateName": "Minas Gerais",
+                        "idConfig": {
+                            "idCard": [
+                                {
+                                    "year": 2023,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 526,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 266,
+                                            "height": 72,
+                                            "top": 294,
+                                            "left": 259
+                                        },
+                                        "faceArea": {
+                                            "width": 143,
+                                            "height": 171,
+                                            "top": 278,
+                                            "left": 106,
+                                            "birthDateAreaDistance": {
+                                                "top": 16,
+                                                "left": 153
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2025,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 511,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 267,
+                                            "height": 79,
+                                            "top": 329,
+                                            "left": 153
+                                        },
+                                        "faceArea": {
+                                            "width": 138,
+                                            "height": 121,
+                                            "top": 249,
+                                            "left": 43,
+                                            "birthDateAreaDistance": {
+                                                "top": 80,
+                                                "left": 110
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ],
+                            "passport": [
+                                {
+                                    "year": 2015,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 BRA",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/BRA([0-9]{2})([0-9]{2})([0-9]{2})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 3,
+                                            "month": 2,
+                                            "year": 1
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 557,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 339,
+                                            "height": 79,
+                                            "top": 455,
+                                            "left": 155
+                                        },
+                                        "faceArea": {
+                                            "width": 161,
+                                            "height": 148,
+                                            "top": 175,
+                                            "left": 51,
+                                            "birthDateAreaDistance": {
+                                                "top": 280,
+                                                "left": 104
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2023,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 BRA",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/BRA([0-9]{2})([0-9]{2})([0-9]{2})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 3,
+                                            "month": 2,
+                                            "year": 1
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 550,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 357,
+                                            "height": 92,
+                                            "top": 445,
+                                            "left": 110
+                                        },
+                                        "faceArea": {
+                                            "width": 168,
+                                            "height": 158,
+                                            "top": 176,
+                                            "left": 50,
+                                            "birthDateAreaDistance": {
+                                                "top": 269,
+                                                "left": 60
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ],
+                            "driverLicence": [
+                                {
+                                    "year": 2017,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 536,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 269,
+                                            "height": 105,
+                                            "top": 201,
+                                            "left": 524
+                                        },
+                                        "faceArea": {
+                                            "width": 167,
+                                            "height": 164,
+                                            "top": 223,
+                                            "left": 163,
+                                            "birthDateAreaDistance": {
+                                                "top": -22,
+                                                "left": 361
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2022,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 545,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 245,
+                                            "height": 85,
+                                            "top": 108,
+                                            "left": 550
+                                        },
+                                        "faceArea": {
+                                            "width": 177,
+                                            "height": 180,
+                                            "top": 254,
+                                            "left": 138,
+                                            "birthDateAreaDistance": {
+                                                "top": -146,
+                                                "left": 412
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ]
+                        }
+                    },
+                    "MS": {
+                        "stateName": "Mato Grosso do Sul",
+                        "idConfig": {
+                            "idCard": [
+                                {
+                                    "year": 2023,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 526,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 266,
+                                            "height": 72,
+                                            "top": 294,
+                                            "left": 259
+                                        },
+                                        "faceArea": {
+                                            "width": 143,
+                                            "height": 171,
+                                            "top": 278,
+                                            "left": 106,
+                                            "birthDateAreaDistance": {
+                                                "top": 16,
+                                                "left": 153
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2025,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 511,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 267,
+                                            "height": 79,
+                                            "top": 329,
+                                            "left": 153
+                                        },
+                                        "faceArea": {
+                                            "width": 138,
+                                            "height": 121,
+                                            "top": 249,
+                                            "left": 43,
+                                            "birthDateAreaDistance": {
+                                                "top": 80,
+                                                "left": 110
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ],
+                            "passport": [
+                                {
+                                    "year": 2015,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 BRA",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/BRA([0-9]{2})([0-9]{2})([0-9]{2})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 3,
+                                            "month": 2,
+                                            "year": 1
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 557,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 339,
+                                            "height": 79,
+                                            "top": 455,
+                                            "left": 155
+                                        },
+                                        "faceArea": {
+                                            "width": 161,
+                                            "height": 148,
+                                            "top": 175,
+                                            "left": 51,
+                                            "birthDateAreaDistance": {
+                                                "top": 280,
+                                                "left": 104
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2023,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 BRA",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/BRA([0-9]{2})([0-9]{2})([0-9]{2})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 3,
+                                            "month": 2,
+                                            "year": 1
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 550,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 357,
+                                            "height": 92,
+                                            "top": 445,
+                                            "left": 110
+                                        },
+                                        "faceArea": {
+                                            "width": 168,
+                                            "height": 158,
+                                            "top": 176,
+                                            "left": 50,
+                                            "birthDateAreaDistance": {
+                                                "top": 269,
+                                                "left": 60
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ],
+                            "driverLicence": [
+                                {
+                                    "year": 2017,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 536,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 269,
+                                            "height": 105,
+                                            "top": 201,
+                                            "left": 524
+                                        },
+                                        "faceArea": {
+                                            "width": 167,
+                                            "height": 164,
+                                            "top": 223,
+                                            "left": 163,
+                                            "birthDateAreaDistance": {
+                                                "top": -22,
+                                                "left": 361
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2022,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 545,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 245,
+                                            "height": 85,
+                                            "top": 108,
+                                            "left": 550
+                                        },
+                                        "faceArea": {
+                                            "width": 177,
+                                            "height": 180,
+                                            "top": 254,
+                                            "left": 138,
+                                            "birthDateAreaDistance": {
+                                                "top": -146,
+                                                "left": 412
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ]
+                        }
+                    },
+                    "MT": {
+                        "stateName": "Mato Grosso",
+                        "idConfig": {
+                            "idCard": [
+                                {
+                                    "year": 2023,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 526,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 266,
+                                            "height": 72,
+                                            "top": 294,
+                                            "left": 259
+                                        },
+                                        "faceArea": {
+                                            "width": 143,
+                                            "height": 171,
+                                            "top": 278,
+                                            "left": 106,
+                                            "birthDateAreaDistance": {
+                                                "top": 16,
+                                                "left": 153
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2025,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 511,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 267,
+                                            "height": 79,
+                                            "top": 329,
+                                            "left": 153
+                                        },
+                                        "faceArea": {
+                                            "width": 138,
+                                            "height": 121,
+                                            "top": 249,
+                                            "left": 43,
+                                            "birthDateAreaDistance": {
+                                                "top": 80,
+                                                "left": 110
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ],
+                            "passport": [
+                                {
+                                    "year": 2015,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 BRA",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/BRA([0-9]{2})([0-9]{2})([0-9]{2})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 3,
+                                            "month": 2,
+                                            "year": 1
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 557,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 339,
+                                            "height": 79,
+                                            "top": 455,
+                                            "left": 155
+                                        },
+                                        "faceArea": {
+                                            "width": 161,
+                                            "height": 148,
+                                            "top": 175,
+                                            "left": 51,
+                                            "birthDateAreaDistance": {
+                                                "top": 280,
+                                                "left": 104
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2023,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 BRA",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/BRA([0-9]{2})([0-9]{2})([0-9]{2})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 3,
+                                            "month": 2,
+                                            "year": 1
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 550,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 357,
+                                            "height": 92,
+                                            "top": 445,
+                                            "left": 110
+                                        },
+                                        "faceArea": {
+                                            "width": 168,
+                                            "height": 158,
+                                            "top": 176,
+                                            "left": 50,
+                                            "birthDateAreaDistance": {
+                                                "top": 269,
+                                                "left": 60
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ],
+                            "driverLicence": [
+                                {
+                                    "year": 2017,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 536,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 269,
+                                            "height": 105,
+                                            "top": 201,
+                                            "left": 524
+                                        },
+                                        "faceArea": {
+                                            "width": 167,
+                                            "height": 164,
+                                            "top": 223,
+                                            "left": 163,
+                                            "birthDateAreaDistance": {
+                                                "top": -22,
+                                                "left": 361
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2022,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 545,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 245,
+                                            "height": 85,
+                                            "top": 108,
+                                            "left": 550
+                                        },
+                                        "faceArea": {
+                                            "width": 177,
+                                            "height": 180,
+                                            "top": 254,
+                                            "left": 138,
+                                            "birthDateAreaDistance": {
+                                                "top": -146,
+                                                "left": 412
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ]
+                        }
+                    },
+                    "PA": {
+                        "stateName": "Pará",
+                        "idConfig": {
+                            "idCard": [
+                                {
+                                    "year": 2023,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 526,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 266,
+                                            "height": 72,
+                                            "top": 294,
+                                            "left": 259
+                                        },
+                                        "faceArea": {
+                                            "width": 143,
+                                            "height": 171,
+                                            "top": 278,
+                                            "left": 106,
+                                            "birthDateAreaDistance": {
+                                                "top": 16,
+                                                "left": 153
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2025,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 511,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 267,
+                                            "height": 79,
+                                            "top": 329,
+                                            "left": 153
+                                        },
+                                        "faceArea": {
+                                            "width": 138,
+                                            "height": 121,
+                                            "top": 249,
+                                            "left": 43,
+                                            "birthDateAreaDistance": {
+                                                "top": 80,
+                                                "left": 110
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ],
+                            "passport": [
+                                {
+                                    "year": 2015,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 BRA",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/BRA([0-9]{2})([0-9]{2})([0-9]{2})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 3,
+                                            "month": 2,
+                                            "year": 1
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 557,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 339,
+                                            "height": 79,
+                                            "top": 455,
+                                            "left": 155
+                                        },
+                                        "faceArea": {
+                                            "width": 161,
+                                            "height": 148,
+                                            "top": 175,
+                                            "left": 51,
+                                            "birthDateAreaDistance": {
+                                                "top": 280,
+                                                "left": 104
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2023,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 BRA",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/BRA([0-9]{2})([0-9]{2})([0-9]{2})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 3,
+                                            "month": 2,
+                                            "year": 1
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 550,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 357,
+                                            "height": 92,
+                                            "top": 445,
+                                            "left": 110
+                                        },
+                                        "faceArea": {
+                                            "width": 168,
+                                            "height": 158,
+                                            "top": 176,
+                                            "left": 50,
+                                            "birthDateAreaDistance": {
+                                                "top": 269,
+                                                "left": 60
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ],
+                            "driverLicence": [
+                                {
+                                    "year": 2017,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 536,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 269,
+                                            "height": 105,
+                                            "top": 201,
+                                            "left": 524
+                                        },
+                                        "faceArea": {
+                                            "width": 167,
+                                            "height": 164,
+                                            "top": 223,
+                                            "left": 163,
+                                            "birthDateAreaDistance": {
+                                                "top": -22,
+                                                "left": 361
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2022,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 545,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 245,
+                                            "height": 85,
+                                            "top": 108,
+                                            "left": 550
+                                        },
+                                        "faceArea": {
+                                            "width": 177,
+                                            "height": 180,
+                                            "top": 254,
+                                            "left": 138,
+                                            "birthDateAreaDistance": {
+                                                "top": -146,
+                                                "left": 412
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ]
+                        }
+                    },
+                    "PB": {
+                        "stateName": "Paraíba",
+                        "idConfig": {
+                            "idCard": [
+                                {
+                                    "year": 2023,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 526,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 266,
+                                            "height": 72,
+                                            "top": 294,
+                                            "left": 259
+                                        },
+                                        "faceArea": {
+                                            "width": 143,
+                                            "height": 171,
+                                            "top": 278,
+                                            "left": 106,
+                                            "birthDateAreaDistance": {
+                                                "top": 16,
+                                                "left": 153
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2025,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 511,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 267,
+                                            "height": 79,
+                                            "top": 329,
+                                            "left": 153
+                                        },
+                                        "faceArea": {
+                                            "width": 138,
+                                            "height": 121,
+                                            "top": 249,
+                                            "left": 43,
+                                            "birthDateAreaDistance": {
+                                                "top": 80,
+                                                "left": 110
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ],
+                            "passport": [
+                                {
+                                    "year": 2015,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 BRA",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/BRA([0-9]{2})([0-9]{2})([0-9]{2})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 3,
+                                            "month": 2,
+                                            "year": 1
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 557,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 339,
+                                            "height": 79,
+                                            "top": 455,
+                                            "left": 155
+                                        },
+                                        "faceArea": {
+                                            "width": 161,
+                                            "height": 148,
+                                            "top": 175,
+                                            "left": 51,
+                                            "birthDateAreaDistance": {
+                                                "top": 280,
+                                                "left": 104
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2023,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 BRA",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/BRA([0-9]{2})([0-9]{2})([0-9]{2})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 3,
+                                            "month": 2,
+                                            "year": 1
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 550,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 357,
+                                            "height": 92,
+                                            "top": 445,
+                                            "left": 110
+                                        },
+                                        "faceArea": {
+                                            "width": 168,
+                                            "height": 158,
+                                            "top": 176,
+                                            "left": 50,
+                                            "birthDateAreaDistance": {
+                                                "top": 269,
+                                                "left": 60
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ],
+                            "driverLicence": [
+                                {
+                                    "year": 2017,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 536,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 269,
+                                            "height": 105,
+                                            "top": 201,
+                                            "left": 524
+                                        },
+                                        "faceArea": {
+                                            "width": 167,
+                                            "height": 164,
+                                            "top": 223,
+                                            "left": 163,
+                                            "birthDateAreaDistance": {
+                                                "top": -22,
+                                                "left": 361
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2022,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 545,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 245,
+                                            "height": 85,
+                                            "top": 108,
+                                            "left": 550
+                                        },
+                                        "faceArea": {
+                                            "width": 177,
+                                            "height": 180,
+                                            "top": 254,
+                                            "left": 138,
+                                            "birthDateAreaDistance": {
+                                                "top": -146,
+                                                "left": 412
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ]
+                        }
+                    },
+                    "PE": {
+                        "stateName": "Pernambuco",
+                        "idConfig": {
+                            "idCard": [
+                                {
+                                    "year": 2023,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 526,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 266,
+                                            "height": 72,
+                                            "top": 294,
+                                            "left": 259
+                                        },
+                                        "faceArea": {
+                                            "width": 143,
+                                            "height": 171,
+                                            "top": 278,
+                                            "left": 106,
+                                            "birthDateAreaDistance": {
+                                                "top": 16,
+                                                "left": 153
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2025,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 511,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 267,
+                                            "height": 79,
+                                            "top": 329,
+                                            "left": 153
+                                        },
+                                        "faceArea": {
+                                            "width": 138,
+                                            "height": 121,
+                                            "top": 249,
+                                            "left": 43,
+                                            "birthDateAreaDistance": {
+                                                "top": 80,
+                                                "left": 110
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ],
+                            "passport": [
+                                {
+                                    "year": 2015,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 BRA",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/BRA([0-9]{2})([0-9]{2})([0-9]{2})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 3,
+                                            "month": 2,
+                                            "year": 1
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 557,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 339,
+                                            "height": 79,
+                                            "top": 455,
+                                            "left": 155
+                                        },
+                                        "faceArea": {
+                                            "width": 161,
+                                            "height": 148,
+                                            "top": 175,
+                                            "left": 51,
+                                            "birthDateAreaDistance": {
+                                                "top": 280,
+                                                "left": 104
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2023,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 BRA",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/BRA([0-9]{2})([0-9]{2})([0-9]{2})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 3,
+                                            "month": 2,
+                                            "year": 1
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 550,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 357,
+                                            "height": 92,
+                                            "top": 445,
+                                            "left": 110
+                                        },
+                                        "faceArea": {
+                                            "width": 168,
+                                            "height": 158,
+                                            "top": 176,
+                                            "left": 50,
+                                            "birthDateAreaDistance": {
+                                                "top": 269,
+                                                "left": 60
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ],
+                            "driverLicence": [
+                                {
+                                    "year": 2017,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 536,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 269,
+                                            "height": 105,
+                                            "top": 201,
+                                            "left": 524
+                                        },
+                                        "faceArea": {
+                                            "width": 167,
+                                            "height": 164,
+                                            "top": 223,
+                                            "left": 163,
+                                            "birthDateAreaDistance": {
+                                                "top": -22,
+                                                "left": 361
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2022,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 545,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 245,
+                                            "height": 85,
+                                            "top": 108,
+                                            "left": 550
+                                        },
+                                        "faceArea": {
+                                            "width": 177,
+                                            "height": 180,
+                                            "top": 254,
+                                            "left": 138,
+                                            "birthDateAreaDistance": {
+                                                "top": -146,
+                                                "left": 412
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ]
+                        }
+                    },
+                    "PI": {
+                        "stateName": "Piauí",
+                        "idConfig": {
+                            "idCard": [
+                                {
+                                    "year": 2023,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 526,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 266,
+                                            "height": 72,
+                                            "top": 294,
+                                            "left": 259
+                                        },
+                                        "faceArea": {
+                                            "width": 143,
+                                            "height": 171,
+                                            "top": 278,
+                                            "left": 106,
+                                            "birthDateAreaDistance": {
+                                                "top": 16,
+                                                "left": 153
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2025,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 511,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 267,
+                                            "height": 79,
+                                            "top": 329,
+                                            "left": 153
+                                        },
+                                        "faceArea": {
+                                            "width": 138,
+                                            "height": 121,
+                                            "top": 249,
+                                            "left": 43,
+                                            "birthDateAreaDistance": {
+                                                "top": 80,
+                                                "left": 110
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ],
+                            "passport": [
+                                {
+                                    "year": 2015,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 BRA",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/BRA([0-9]{2})([0-9]{2})([0-9]{2})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 3,
+                                            "month": 2,
+                                            "year": 1
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 557,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 339,
+                                            "height": 79,
+                                            "top": 455,
+                                            "left": 155
+                                        },
+                                        "faceArea": {
+                                            "width": 161,
+                                            "height": 148,
+                                            "top": 175,
+                                            "left": 51,
+                                            "birthDateAreaDistance": {
+                                                "top": 280,
+                                                "left": 104
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2023,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 BRA",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/BRA([0-9]{2})([0-9]{2})([0-9]{2})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 3,
+                                            "month": 2,
+                                            "year": 1
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 550,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 357,
+                                            "height": 92,
+                                            "top": 445,
+                                            "left": 110
+                                        },
+                                        "faceArea": {
+                                            "width": 168,
+                                            "height": 158,
+                                            "top": 176,
+                                            "left": 50,
+                                            "birthDateAreaDistance": {
+                                                "top": 269,
+                                                "left": 60
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ],
+                            "driverLicence": [
+                                {
+                                    "year": 2017,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 536,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 269,
+                                            "height": 105,
+                                            "top": 201,
+                                            "left": 524
+                                        },
+                                        "faceArea": {
+                                            "width": 167,
+                                            "height": 164,
+                                            "top": 223,
+                                            "left": 163,
+                                            "birthDateAreaDistance": {
+                                                "top": -22,
+                                                "left": 361
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2022,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 545,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 245,
+                                            "height": 85,
+                                            "top": 108,
+                                            "left": 550
+                                        },
+                                        "faceArea": {
+                                            "width": 177,
+                                            "height": 180,
+                                            "top": 254,
+                                            "left": 138,
+                                            "birthDateAreaDistance": {
+                                                "top": -146,
+                                                "left": 412
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ]
+                        }
+                    },
+                    "PR": {
+                        "stateName": "Paraná",
+                        "idConfig": {
+                            "idCard": [
+                                {
+                                    "year": 2023,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 526,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 266,
+                                            "height": 72,
+                                            "top": 294,
+                                            "left": 259
+                                        },
+                                        "faceArea": {
+                                            "width": 143,
+                                            "height": 171,
+                                            "top": 278,
+                                            "left": 106,
+                                            "birthDateAreaDistance": {
+                                                "top": 16,
+                                                "left": 153
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2025,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 511,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 267,
+                                            "height": 79,
+                                            "top": 329,
+                                            "left": 153
+                                        },
+                                        "faceArea": {
+                                            "width": 138,
+                                            "height": 121,
+                                            "top": 249,
+                                            "left": 43,
+                                            "birthDateAreaDistance": {
+                                                "top": 80,
+                                                "left": 110
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ],
+                            "passport": [
+                                {
+                                    "year": 2015,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 BRA",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/BRA([0-9]{2})([0-9]{2})([0-9]{2})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 3,
+                                            "month": 2,
+                                            "year": 1
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 557,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 339,
+                                            "height": 79,
+                                            "top": 455,
+                                            "left": 155
+                                        },
+                                        "faceArea": {
+                                            "width": 161,
+                                            "height": 148,
+                                            "top": 175,
+                                            "left": 51,
+                                            "birthDateAreaDistance": {
+                                                "top": 280,
+                                                "left": 104
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2023,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 BRA",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/BRA([0-9]{2})([0-9]{2})([0-9]{2})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 3,
+                                            "month": 2,
+                                            "year": 1
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 550,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 357,
+                                            "height": 92,
+                                            "top": 445,
+                                            "left": 110
+                                        },
+                                        "faceArea": {
+                                            "width": 168,
+                                            "height": 158,
+                                            "top": 176,
+                                            "left": 50,
+                                            "birthDateAreaDistance": {
+                                                "top": 269,
+                                                "left": 60
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ],
+                            "driverLicence": [
+                                {
+                                    "year": 2017,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 536,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 269,
+                                            "height": 105,
+                                            "top": 201,
+                                            "left": 524
+                                        },
+                                        "faceArea": {
+                                            "width": 167,
+                                            "height": 164,
+                                            "top": 223,
+                                            "left": 163,
+                                            "birthDateAreaDistance": {
+                                                "top": -22,
+                                                "left": 361
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2022,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 545,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 245,
+                                            "height": 85,
+                                            "top": 108,
+                                            "left": 550
+                                        },
+                                        "faceArea": {
+                                            "width": 177,
+                                            "height": 180,
+                                            "top": 254,
+                                            "left": 138,
+                                            "birthDateAreaDistance": {
+                                                "top": -146,
+                                                "left": 412
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ]
+                        }
+                    },
+                    "RJ": {
+                        "stateName": "Rio de Janeiro",
+                        "idConfig": {
+                            "idCard": [
+                                {
+                                    "year": 2023,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 526,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 266,
+                                            "height": 72,
+                                            "top": 294,
+                                            "left": 259
+                                        },
+                                        "faceArea": {
+                                            "width": 143,
+                                            "height": 171,
+                                            "top": 278,
+                                            "left": 106,
+                                            "birthDateAreaDistance": {
+                                                "top": 16,
+                                                "left": 153
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2025,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 511,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 267,
+                                            "height": 79,
+                                            "top": 329,
+                                            "left": 153
+                                        },
+                                        "faceArea": {
+                                            "width": 138,
+                                            "height": 121,
+                                            "top": 249,
+                                            "left": 43,
+                                            "birthDateAreaDistance": {
+                                                "top": 80,
+                                                "left": 110
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ],
+                            "passport": [
+                                {
+                                    "year": 2015,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 BRA",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/BRA([0-9]{2})([0-9]{2})([0-9]{2})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 3,
+                                            "month": 2,
+                                            "year": 1
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 557,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 339,
+                                            "height": 79,
+                                            "top": 455,
+                                            "left": 155
+                                        },
+                                        "faceArea": {
+                                            "width": 161,
+                                            "height": 148,
+                                            "top": 175,
+                                            "left": 51,
+                                            "birthDateAreaDistance": {
+                                                "top": 280,
+                                                "left": 104
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2023,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 BRA",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/BRA([0-9]{2})([0-9]{2})([0-9]{2})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 3,
+                                            "month": 2,
+                                            "year": 1
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 550,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 357,
+                                            "height": 92,
+                                            "top": 445,
+                                            "left": 110
+                                        },
+                                        "faceArea": {
+                                            "width": 168,
+                                            "height": 158,
+                                            "top": 176,
+                                            "left": 50,
+                                            "birthDateAreaDistance": {
+                                                "top": 269,
+                                                "left": 60
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ],
+                            "driverLicence": [
+                                {
+                                    "year": 2017,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 536,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 269,
+                                            "height": 105,
+                                            "top": 201,
+                                            "left": 524
+                                        },
+                                        "faceArea": {
+                                            "width": 167,
+                                            "height": 164,
+                                            "top": 223,
+                                            "left": 163,
+                                            "birthDateAreaDistance": {
+                                                "top": -22,
+                                                "left": 361
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2022,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 545,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 245,
+                                            "height": 85,
+                                            "top": 108,
+                                            "left": 550
+                                        },
+                                        "faceArea": {
+                                            "width": 177,
+                                            "height": 180,
+                                            "top": 254,
+                                            "left": 138,
+                                            "birthDateAreaDistance": {
+                                                "top": -146,
+                                                "left": 412
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ]
+                        }
+                    },
+                    "RN": {
+                        "stateName": "Rio Grande do Norte",
+                        "idConfig": {
+                            "idCard": [
+                                {
+                                    "year": 2023,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 526,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 266,
+                                            "height": 72,
+                                            "top": 294,
+                                            "left": 259
+                                        },
+                                        "faceArea": {
+                                            "width": 143,
+                                            "height": 171,
+                                            "top": 278,
+                                            "left": 106,
+                                            "birthDateAreaDistance": {
+                                                "top": 16,
+                                                "left": 153
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2025,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 511,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 267,
+                                            "height": 79,
+                                            "top": 329,
+                                            "left": 153
+                                        },
+                                        "faceArea": {
+                                            "width": 138,
+                                            "height": 121,
+                                            "top": 249,
+                                            "left": 43,
+                                            "birthDateAreaDistance": {
+                                                "top": 80,
+                                                "left": 110
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ],
+                            "passport": [
+                                {
+                                    "year": 2015,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 BRA",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/BRA([0-9]{2})([0-9]{2})([0-9]{2})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 3,
+                                            "month": 2,
+                                            "year": 1
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 557,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 339,
+                                            "height": 79,
+                                            "top": 455,
+                                            "left": 155
+                                        },
+                                        "faceArea": {
+                                            "width": 161,
+                                            "height": 148,
+                                            "top": 175,
+                                            "left": 51,
+                                            "birthDateAreaDistance": {
+                                                "top": 280,
+                                                "left": 104
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2023,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 BRA",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/BRA([0-9]{2})([0-9]{2})([0-9]{2})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 3,
+                                            "month": 2,
+                                            "year": 1
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 550,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 357,
+                                            "height": 92,
+                                            "top": 445,
+                                            "left": 110
+                                        },
+                                        "faceArea": {
+                                            "width": 168,
+                                            "height": 158,
+                                            "top": 176,
+                                            "left": 50,
+                                            "birthDateAreaDistance": {
+                                                "top": 269,
+                                                "left": 60
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ],
+                            "driverLicence": [
+                                {
+                                    "year": 2017,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 536,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 269,
+                                            "height": 105,
+                                            "top": 201,
+                                            "left": 524
+                                        },
+                                        "faceArea": {
+                                            "width": 167,
+                                            "height": 164,
+                                            "top": 223,
+                                            "left": 163,
+                                            "birthDateAreaDistance": {
+                                                "top": -22,
+                                                "left": 361
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2022,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 545,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 245,
+                                            "height": 85,
+                                            "top": 108,
+                                            "left": 550
+                                        },
+                                        "faceArea": {
+                                            "width": 177,
+                                            "height": 180,
+                                            "top": 254,
+                                            "left": 138,
+                                            "birthDateAreaDistance": {
+                                                "top": -146,
+                                                "left": 412
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ]
+                        }
+                    },
+                    "RO": {
+                        "stateName": "Rondônia",
+                        "idConfig": {
+                            "idCard": [
+                                {
+                                    "year": 2023,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 526,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 266,
+                                            "height": 72,
+                                            "top": 294,
+                                            "left": 259
+                                        },
+                                        "faceArea": {
+                                            "width": 143,
+                                            "height": 171,
+                                            "top": 278,
+                                            "left": 106,
+                                            "birthDateAreaDistance": {
+                                                "top": 16,
+                                                "left": 153
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2025,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 511,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 267,
+                                            "height": 79,
+                                            "top": 329,
+                                            "left": 153
+                                        },
+                                        "faceArea": {
+                                            "width": 138,
+                                            "height": 121,
+                                            "top": 249,
+                                            "left": 43,
+                                            "birthDateAreaDistance": {
+                                                "top": 80,
+                                                "left": 110
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ],
+                            "passport": [
+                                {
+                                    "year": 2015,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 BRA",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/BRA([0-9]{2})([0-9]{2})([0-9]{2})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 3,
+                                            "month": 2,
+                                            "year": 1
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 557,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 339,
+                                            "height": 79,
+                                            "top": 455,
+                                            "left": 155
+                                        },
+                                        "faceArea": {
+                                            "width": 161,
+                                            "height": 148,
+                                            "top": 175,
+                                            "left": 51,
+                                            "birthDateAreaDistance": {
+                                                "top": 280,
+                                                "left": 104
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2023,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 BRA",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/BRA([0-9]{2})([0-9]{2})([0-9]{2})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 3,
+                                            "month": 2,
+                                            "year": 1
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 550,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 357,
+                                            "height": 92,
+                                            "top": 445,
+                                            "left": 110
+                                        },
+                                        "faceArea": {
+                                            "width": 168,
+                                            "height": 158,
+                                            "top": 176,
+                                            "left": 50,
+                                            "birthDateAreaDistance": {
+                                                "top": 269,
+                                                "left": 60
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ],
+                            "driverLicence": [
+                                {
+                                    "year": 2017,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 536,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 269,
+                                            "height": 105,
+                                            "top": 201,
+                                            "left": 524
+                                        },
+                                        "faceArea": {
+                                            "width": 167,
+                                            "height": 164,
+                                            "top": 223,
+                                            "left": 163,
+                                            "birthDateAreaDistance": {
+                                                "top": -22,
+                                                "left": 361
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2022,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 545,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 245,
+                                            "height": 85,
+                                            "top": 108,
+                                            "left": 550
+                                        },
+                                        "faceArea": {
+                                            "width": 177,
+                                            "height": 180,
+                                            "top": 254,
+                                            "left": 138,
+                                            "birthDateAreaDistance": {
+                                                "top": -146,
+                                                "left": 412
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ]
+                        }
+                    },
+                    "RR": {
+                        "stateName": "Roraima",
+                        "idConfig": {
+                            "idCard": [
+                                {
+                                    "year": 2023,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 526,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 266,
+                                            "height": 72,
+                                            "top": 294,
+                                            "left": 259
+                                        },
+                                        "faceArea": {
+                                            "width": 143,
+                                            "height": 171,
+                                            "top": 278,
+                                            "left": 106,
+                                            "birthDateAreaDistance": {
+                                                "top": 16,
+                                                "left": 153
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2025,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 511,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 267,
+                                            "height": 79,
+                                            "top": 329,
+                                            "left": 153
+                                        },
+                                        "faceArea": {
+                                            "width": 138,
+                                            "height": 121,
+                                            "top": 249,
+                                            "left": 43,
+                                            "birthDateAreaDistance": {
+                                                "top": 80,
+                                                "left": 110
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ],
+                            "passport": [
+                                {
+                                    "year": 2015,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 BRA",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/BRA([0-9]{2})([0-9]{2})([0-9]{2})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 3,
+                                            "month": 2,
+                                            "year": 1
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 557,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 339,
+                                            "height": 79,
+                                            "top": 455,
+                                            "left": 155
+                                        },
+                                        "faceArea": {
+                                            "width": 161,
+                                            "height": 148,
+                                            "top": 175,
+                                            "left": 51,
+                                            "birthDateAreaDistance": {
+                                                "top": 280,
+                                                "left": 104
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2023,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 BRA",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/BRA([0-9]{2})([0-9]{2})([0-9]{2})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 3,
+                                            "month": 2,
+                                            "year": 1
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 550,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 357,
+                                            "height": 92,
+                                            "top": 445,
+                                            "left": 110
+                                        },
+                                        "faceArea": {
+                                            "width": 168,
+                                            "height": 158,
+                                            "top": 176,
+                                            "left": 50,
+                                            "birthDateAreaDistance": {
+                                                "top": 269,
+                                                "left": 60
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ],
+                            "driverLicence": [
+                                {
+                                    "year": 2017,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 536,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 269,
+                                            "height": 105,
+                                            "top": 201,
+                                            "left": 524
+                                        },
+                                        "faceArea": {
+                                            "width": 167,
+                                            "height": 164,
+                                            "top": 223,
+                                            "left": 163,
+                                            "birthDateAreaDistance": {
+                                                "top": -22,
+                                                "left": 361
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2022,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 545,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 245,
+                                            "height": 85,
+                                            "top": 108,
+                                            "left": 550
+                                        },
+                                        "faceArea": {
+                                            "width": 177,
+                                            "height": 180,
+                                            "top": 254,
+                                            "left": 138,
+                                            "birthDateAreaDistance": {
+                                                "top": -146,
+                                                "left": 412
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ]
+                        }
+                    },
+                    "RS": {
+                        "stateName": "Rio Grande do Sul",
+                        "idConfig": {
+                            "idCard": [
+                                {
+                                    "year": 2023,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 526,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 266,
+                                            "height": 72,
+                                            "top": 294,
+                                            "left": 259
+                                        },
+                                        "faceArea": {
+                                            "width": 143,
+                                            "height": 171,
+                                            "top": 278,
+                                            "left": 106,
+                                            "birthDateAreaDistance": {
+                                                "top": 16,
+                                                "left": 153
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2025,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 511,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 267,
+                                            "height": 79,
+                                            "top": 329,
+                                            "left": 153
+                                        },
+                                        "faceArea": {
+                                            "width": 138,
+                                            "height": 121,
+                                            "top": 249,
+                                            "left": 43,
+                                            "birthDateAreaDistance": {
+                                                "top": 80,
+                                                "left": 110
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ],
+                            "passport": [
+                                {
+                                    "year": 2015,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 BRA",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/BRA([0-9]{2})([0-9]{2})([0-9]{2})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 3,
+                                            "month": 2,
+                                            "year": 1
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 557,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 339,
+                                            "height": 79,
+                                            "top": 455,
+                                            "left": 155
+                                        },
+                                        "faceArea": {
+                                            "width": 161,
+                                            "height": 148,
+                                            "top": 175,
+                                            "left": 51,
+                                            "birthDateAreaDistance": {
+                                                "top": 280,
+                                                "left": 104
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2023,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 BRA",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/BRA([0-9]{2})([0-9]{2})([0-9]{2})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 3,
+                                            "month": 2,
+                                            "year": 1
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 550,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 357,
+                                            "height": 92,
+                                            "top": 445,
+                                            "left": 110
+                                        },
+                                        "faceArea": {
+                                            "width": 168,
+                                            "height": 158,
+                                            "top": 176,
+                                            "left": 50,
+                                            "birthDateAreaDistance": {
+                                                "top": 269,
+                                                "left": 60
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ],
+                            "driverLicence": [
+                                {
+                                    "year": 2017,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 536,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 269,
+                                            "height": 105,
+                                            "top": 201,
+                                            "left": 524
+                                        },
+                                        "faceArea": {
+                                            "width": 167,
+                                            "height": 164,
+                                            "top": 223,
+                                            "left": 163,
+                                            "birthDateAreaDistance": {
+                                                "top": -22,
+                                                "left": 361
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2022,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 545,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 245,
+                                            "height": 85,
+                                            "top": 108,
+                                            "left": 550
+                                        },
+                                        "faceArea": {
+                                            "width": 177,
+                                            "height": 180,
+                                            "top": 254,
+                                            "left": 138,
+                                            "birthDateAreaDistance": {
+                                                "top": -146,
+                                                "left": 412
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ]
+                        }
+                    },
+                    "SC": {
+                        "stateName": "Santa Catarina",
+                        "idConfig": {
+                            "idCard": [
+                                {
+                                    "year": 2023,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 526,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 266,
+                                            "height": 72,
+                                            "top": 294,
+                                            "left": 259
+                                        },
+                                        "faceArea": {
+                                            "width": 143,
+                                            "height": 171,
+                                            "top": 278,
+                                            "left": 106,
+                                            "birthDateAreaDistance": {
+                                                "top": 16,
+                                                "left": 153
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2025,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 511,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 267,
+                                            "height": 79,
+                                            "top": 329,
+                                            "left": 153
+                                        },
+                                        "faceArea": {
+                                            "width": 138,
+                                            "height": 121,
+                                            "top": 249,
+                                            "left": 43,
+                                            "birthDateAreaDistance": {
+                                                "top": 80,
+                                                "left": 110
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ],
+                            "passport": [
+                                {
+                                    "year": 2015,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 BRA",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/BRA([0-9]{2})([0-9]{2})([0-9]{2})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 3,
+                                            "month": 2,
+                                            "year": 1
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 557,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 339,
+                                            "height": 79,
+                                            "top": 455,
+                                            "left": 155
+                                        },
+                                        "faceArea": {
+                                            "width": 161,
+                                            "height": 148,
+                                            "top": 175,
+                                            "left": 51,
+                                            "birthDateAreaDistance": {
+                                                "top": 280,
+                                                "left": 104
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2023,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 BRA",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/BRA([0-9]{2})([0-9]{2})([0-9]{2})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 3,
+                                            "month": 2,
+                                            "year": 1
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 550,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 357,
+                                            "height": 92,
+                                            "top": 445,
+                                            "left": 110
+                                        },
+                                        "faceArea": {
+                                            "width": 168,
+                                            "height": 158,
+                                            "top": 176,
+                                            "left": 50,
+                                            "birthDateAreaDistance": {
+                                                "top": 269,
+                                                "left": 60
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ],
+                            "driverLicence": [
+                                {
+                                    "year": 2017,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 536,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 269,
+                                            "height": 105,
+                                            "top": 201,
+                                            "left": 524
+                                        },
+                                        "faceArea": {
+                                            "width": 167,
+                                            "height": 164,
+                                            "top": 223,
+                                            "left": 163,
+                                            "birthDateAreaDistance": {
+                                                "top": -22,
+                                                "left": 361
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2022,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 545,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 245,
+                                            "height": 85,
+                                            "top": 108,
+                                            "left": 550
+                                        },
+                                        "faceArea": {
+                                            "width": 177,
+                                            "height": 180,
+                                            "top": 254,
+                                            "left": 138,
+                                            "birthDateAreaDistance": {
+                                                "top": -146,
+                                                "left": 412
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ]
+                        }
+                    },
+                    "SE": {
+                        "stateName": "Sergipe",
+                        "idConfig": {
+                            "idCard": [
+                                {
+                                    "year": 2023,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 526,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 266,
+                                            "height": 72,
+                                            "top": 294,
+                                            "left": 259
+                                        },
+                                        "faceArea": {
+                                            "width": 143,
+                                            "height": 171,
+                                            "top": 278,
+                                            "left": 106,
+                                            "birthDateAreaDistance": {
+                                                "top": 16,
+                                                "left": 153
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2025,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 511,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 267,
+                                            "height": 79,
+                                            "top": 329,
+                                            "left": 153
+                                        },
+                                        "faceArea": {
+                                            "width": 138,
+                                            "height": 121,
+                                            "top": 249,
+                                            "left": 43,
+                                            "birthDateAreaDistance": {
+                                                "top": 80,
+                                                "left": 110
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ],
+                            "passport": [
+                                {
+                                    "year": 2015,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 BRA",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/BRA([0-9]{2})([0-9]{2})([0-9]{2})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 3,
+                                            "month": 2,
+                                            "year": 1
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 557,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 339,
+                                            "height": 79,
+                                            "top": 455,
+                                            "left": 155
+                                        },
+                                        "faceArea": {
+                                            "width": 161,
+                                            "height": 148,
+                                            "top": 175,
+                                            "left": 51,
+                                            "birthDateAreaDistance": {
+                                                "top": 280,
+                                                "left": 104
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2023,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 BRA",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/BRA([0-9]{2})([0-9]{2})([0-9]{2})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 3,
+                                            "month": 2,
+                                            "year": 1
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 550,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 357,
+                                            "height": 92,
+                                            "top": 445,
+                                            "left": 110
+                                        },
+                                        "faceArea": {
+                                            "width": 168,
+                                            "height": 158,
+                                            "top": 176,
+                                            "left": 50,
+                                            "birthDateAreaDistance": {
+                                                "top": 269,
+                                                "left": 60
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ],
+                            "driverLicence": [
+                                {
+                                    "year": 2017,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 536,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 269,
+                                            "height": 105,
+                                            "top": 201,
+                                            "left": 524
+                                        },
+                                        "faceArea": {
+                                            "width": 167,
+                                            "height": 164,
+                                            "top": 223,
+                                            "left": 163,
+                                            "birthDateAreaDistance": {
+                                                "top": -22,
+                                                "left": 361
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2022,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 545,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 245,
+                                            "height": 85,
+                                            "top": 108,
+                                            "left": 550
+                                        },
+                                        "faceArea": {
+                                            "width": 177,
+                                            "height": 180,
+                                            "top": 254,
+                                            "left": 138,
+                                            "birthDateAreaDistance": {
+                                                "top": -146,
+                                                "left": 412
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ]
+                        }
+                    },
+                    "SP": {
+                        "stateName": "São Paulo",
+                        "idConfig": {
+                            "idCard": [
+                                {
+                                    "year": 2023,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 526,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 266,
+                                            "height": 72,
+                                            "top": 294,
+                                            "left": 259
+                                        },
+                                        "faceArea": {
+                                            "width": 143,
+                                            "height": 171,
+                                            "top": 278,
+                                            "left": 106,
+                                            "birthDateAreaDistance": {
+                                                "top": 16,
+                                                "left": 153
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2025,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 511,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 267,
+                                            "height": 79,
+                                            "top": 329,
+                                            "left": 153
+                                        },
+                                        "faceArea": {
+                                            "width": 138,
+                                            "height": 121,
+                                            "top": 249,
+                                            "left": 43,
+                                            "birthDateAreaDistance": {
+                                                "top": 80,
+                                                "left": 110
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ],
+                            "passport": [
+                                {
+                                    "year": 2015,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 BRA",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/BRA([0-9]{2})([0-9]{2})([0-9]{2})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 3,
+                                            "month": 2,
+                                            "year": 1
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 557,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 339,
+                                            "height": 79,
+                                            "top": 455,
+                                            "left": 155
+                                        },
+                                        "faceArea": {
+                                            "width": 161,
+                                            "height": 148,
+                                            "top": 175,
+                                            "left": 51,
+                                            "birthDateAreaDistance": {
+                                                "top": 280,
+                                                "left": 104
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2023,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 BRA",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/BRA([0-9]{2})([0-9]{2})([0-9]{2})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 3,
+                                            "month": 2,
+                                            "year": 1
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 550,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 357,
+                                            "height": 92,
+                                            "top": 445,
+                                            "left": 110
+                                        },
+                                        "faceArea": {
+                                            "width": 168,
+                                            "height": 158,
+                                            "top": 176,
+                                            "left": 50,
+                                            "birthDateAreaDistance": {
+                                                "top": 269,
+                                                "left": 60
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ],
+                            "driverLicence": [
+                                {
+                                    "year": 2017,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 536,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 269,
+                                            "height": 105,
+                                            "top": 201,
+                                            "left": 524
+                                        },
+                                        "faceArea": {
+                                            "width": 167,
+                                            "height": 164,
+                                            "top": 223,
+                                            "left": 163,
+                                            "birthDateAreaDistance": {
+                                                "top": -22,
+                                                "left": 361
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2022,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 545,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 245,
+                                            "height": 85,
+                                            "top": 108,
+                                            "left": 550
+                                        },
+                                        "faceArea": {
+                                            "width": 177,
+                                            "height": 180,
+                                            "top": 254,
+                                            "left": 138,
+                                            "birthDateAreaDistance": {
+                                                "top": -146,
+                                                "left": 412
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ]
+                        }
+                    },
+                    "TO": {
+                        "stateName": "Tocantins",
+                        "idConfig": {
+                            "idCard": [
+                                {
+                                    "year": 2023,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 526,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 266,
+                                            "height": 72,
+                                            "top": 294,
+                                            "left": 259
+                                        },
+                                        "faceArea": {
+                                            "width": 143,
+                                            "height": 171,
+                                            "top": 278,
+                                            "left": 106,
+                                            "birthDateAreaDistance": {
+                                                "top": 16,
+                                                "left": 153
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2025,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 511,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 267,
+                                            "height": 79,
+                                            "top": 329,
+                                            "left": 153
+                                        },
+                                        "faceArea": {
+                                            "width": 138,
+                                            "height": 121,
+                                            "top": 249,
+                                            "left": 43,
+                                            "birthDateAreaDistance": {
+                                                "top": 80,
+                                                "left": 110
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ],
+                            "passport": [
+                                {
+                                    "year": 2015,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 BRA",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/BRA([0-9]{2})([0-9]{2})([0-9]{2})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 3,
+                                            "month": 2,
+                                            "year": 1
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 557,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 339,
+                                            "height": 79,
+                                            "top": 455,
+                                            "left": 155
+                                        },
+                                        "faceArea": {
+                                            "width": 161,
+                                            "height": 148,
+                                            "top": 175,
+                                            "left": 51,
+                                            "birthDateAreaDistance": {
+                                                "top": 280,
+                                                "left": 104
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2023,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 BRA",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/BRA([0-9]{2})([0-9]{2})([0-9]{2})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 3,
+                                            "month": 2,
+                                            "year": 1
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 550,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 357,
+                                            "height": 92,
+                                            "top": 445,
+                                            "left": 110
+                                        },
+                                        "faceArea": {
+                                            "width": 168,
+                                            "height": 158,
+                                            "top": 176,
+                                            "left": 50,
+                                            "birthDateAreaDistance": {
+                                                "top": 269,
+                                                "left": 60
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ],
+                            "driverLicence": [
+                                {
+                                    "year": 2017,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 536,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 269,
+                                            "height": 105,
+                                            "top": 201,
+                                            "left": 524
+                                        },
+                                        "faceArea": {
+                                            "width": 167,
+                                            "height": 164,
+                                            "top": 223,
+                                            "left": 163,
+                                            "birthDateAreaDistance": {
+                                                "top": -22,
+                                                "left": 361
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                },
+                                {
+                                    "year": 2022,
+                                    "tesseractConfig": {
+                                        "tessedit_char_whitelist": "1234567890 /",
+                                        "tessedit_ocr_engine_mode": 2
+                                    },
+                                    "stripWhiteSpace": false,
+                                    "textMatcherRule": [
+                                        "/([0-9]{2})\\/([0-9]{2})\\/([0-9]{4})/gi"
+                                    ],
+                                    "dateComponentsPosition": [
+                                        {
+                                            "day": 1,
+                                            "month": 2,
+                                            "year": 3
+                                        }
+                                    ],
+                                    "monthNameLanguage": "en",
+                                    "brightness": 10,
+                                    "contrast": 40,
+                                    "threshold": 0,
+                                    "idSizeList": {
+                                        "container": {
+                                            "width": 800,
+                                            "height": 545,
+                                            "ratioType": 1
+                                        },
+                                        "birthDateArea": {
+                                            "width": 245,
+                                            "height": 85,
+                                            "top": 108,
+                                            "left": 550
+                                        },
+                                        "faceArea": {
+                                            "width": 177,
+                                            "height": 180,
+                                            "top": 254,
+                                            "left": 138,
+                                            "birthDateAreaDistance": {
+                                                "top": -146,
+                                                "left": 412
+                                            }
+                                        }
+                                    },
+                                    "idRegionZoom": 2
+                                }
+                            ]
+                        }
+                    },
+                }
+            },
             "CA": {
                 "countryName": "Canada",
                 "hasMultipleState": true,
